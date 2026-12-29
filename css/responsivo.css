@@ -1,21 +1,108 @@
-@media (max-width:1180px){
-  .topo,.hero{margin-left:16px;margin-right:16px}
-  .agendar{margin:0 16px}
+@media (max-width: 980px) {
+  .container { width: min(100% - 44px, 760px); }
+  .topo { gap: 15px; }
+  #menu { gap: 15px; font-size: 11px; }
+  .botao-nav { padding-inline: 12px; font-size: 11px; }
+  .hero-grid { gap: 5%; }
+  .hero-foto { min-height: 390px; }
+  .clinica { gap: 6%; }
+  .clinica-foto, .clinica-foto img { min-height: 390px; }
+  .servicos-lista { column-gap: 28px; }
+  .servico-item { grid-template-columns: minmax(110px, .7fr) 1.3fr auto; gap: 12px; }
+  .prof-foto { height: 290px; }
+  .avaliacao-conteudo { gap: 28px; }
+  .cta { padding-inline: 38px; }
 }
-@media (max-width:860px){
-  .topo{padding-left:20px;flex-wrap:wrap;border-radius:28px}
-  .topo>.botao{display:none}
-  .menu-btn{display:block;border:0;background:var(--menta);color:var(--tinta);padding:10px 18px;border-radius:99px;font:700 .9rem Manrope,sans-serif}
-  #menu{display:none;width:100%;flex-direction:column;gap:12px;padding:16px 0}
-  #menu.aberto{display:flex}
-  .hero,.sobre{grid-template-columns:1fr}
-  .hero{padding:40px 20px 20px}
-  .um{right:0}.dois{left:0}
-  .destaques{grid-template-columns:1fr;gap:16px}
-  #form{grid-template-columns:1fr}
-  .agendar{padding:40px 24px}
+
+@media (max-width: 760px) {
+  html { scroll-padding-top: 78px; }
+  .container { width: calc(100% - 40px); }
+  .faixa-conteudo { min-height: 34px; }
+  .faixa-conteudo > span { max-width: 45%; font-size: 9px; line-height: 1.25; }
+  .faixa-contato { gap: 12px; font-size: 9px; }
+  .topo { height: 70px; }
+  .logo { font-size: 21px; }
+  .logo-simbolo { width: 34px; height: 34px; font-size: 24px; }
+  .menu-btn { width: 42px; height: 42px; display: grid; align-content: center; justify-items: center; gap: 5px; margin-left: auto; border: 1px solid var(--line); background: transparent; color: var(--ink); }
+  .menu-btn span { width: 18px; height: 1px; background: var(--ink); transition: transform .2s ease; }
+  .menu-btn[aria-expanded="true"] span:first-child { transform: translateY(3px) rotate(45deg); }
+  .menu-btn[aria-expanded="true"] span:last-child { transform: translateY(-3px) rotate(-45deg); }
+  #menu { position: absolute; top: calc(100% - 1px); left: -20px; right: -20px; display: none; align-items: stretch; padding: 9px 20px 18px; background: var(--cream); box-shadow: 0 16px 20px rgba(38,59,55,.06); }
+  #menu.aberto { display: flex; flex-direction: column; gap: 0; }
+  #menu > a:not(.menu-agendar) { padding: 12px 0; border-top: 1px solid var(--line); font-size: 13px; }
+  .menu-agendar { min-height: 45px; display: flex; align-items: center; justify-content: center; margin-top: 10px; background: var(--green); color: white; font-size: 12px; font-weight: 600; }
+  .botao-nav { display: none; }
+
+  .hero { padding: 23px 0 45px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+  .hero-copy { padding: 17px 0 0; }
+  .hero-intro { margin-bottom: 12px; font-size: 13px; }
+  h1 { max-width: 520px; margin-bottom: 15px; font-size: clamp(46px, 12vw, 65px); }
+  .hero-descricao { max-width: 470px; margin-bottom: 21px; font-size: 13px; }
+  .hero-acoes { align-items: flex-start; gap: 11px 16px; }
+  .hero-confianca { margin-top: 22px; }
+  .hero-foto { height: min(100vw, 445px); min-height: 340px; margin-right: 8px; }
+  .hero-foto figcaption { left: 10px; bottom: 4px; padding: 12px 14px; }
+  .hero-foto figcaption b { font-size: 13px; }
+  .hero-foto figcaption small { font-size: 9px; }
+
+  .numeros-grid { min-height: 0; grid-template-columns: repeat(2, 1fr); gap: 22px 0; padding-block: 24px 18px; }
+  .numeros-grid > div { min-height: 50px; padding-left: 17px; }
+  .numeros-grid > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .numeros-grid strong { font-size: 29px; }
+  .numeros-grid > small { margin-top: -7px; font-size: 9px; }
+  .secao { padding-top: 72px; padding-bottom: 72px; }
+  .clinica { grid-template-columns: 1fr; gap: 35px; }
+  .clinica-foto, .clinica-foto img { min-height: 0; height: min(88vw, 390px); }
+  .clinica-foto { margin-right: 11px; padding: 0 14px 14px 0; }
+  .foto-legenda { right: -11px; bottom: 26px; max-width: 200px; font-size: 13px; }
+  .clinica-copy h2, .cabeca-secao h2 { font-size: 39px; }
+  .clinica-copy > p { font-size: 12px; }
+
+  .tratamentos.secao { padding-top: 70px; padding-bottom: 70px; }
+  .cabeca-secao { display: block; margin-bottom: 25px; }
+  .cabeca-secao > .link-simples { margin-top: 16px; }
+  .cabeca-secao p { max-width: 450px; margin-top: 8px; font-size: 12px; }
+  .servicos-lista { grid-template-columns: 1fr; }
+  .servico-item { min-height: 104px; grid-template-columns: 1fr auto; gap: 2px 13px; padding: 13px 0; }
+  .servico-titulo { font-size: 19px; }
+  .servico-item p { grid-column: 1; font-size: 11px; }
+  .servico-item > a { grid-column: 2; grid-row: 1 / span 2; padding-left: 10px; }
+
+  .equipe { padding-top: 72px; }
+  .equipe-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 14px; }
+  .prof-foto { height: min(66vw, 290px); }
+  .profissional h3 { margin-top: 12px; font-size: 17px; }
+  .profissional > p { font-size: 9px; }
+  .nota-ficticia { line-height: 1.5; }
+
+  .avaliacoes { padding: 58px 0; }
+  .avaliacao-conteudo { display: grid; gap: 22px; }
+  .avaliacao-nota { margin-bottom: 13px; font-size: 24px; }
+  .avaliacao-conteudo h2 { margin-bottom: 18px; font-size: 29px; }
+  .botao-claro { width: fit-content; }
+
+  .jornada { padding-top: 72px; padding-bottom: 70px; }
+  .jornada .cabeca-secao { margin-bottom: 25px; }
+  .passos { grid-template-columns: 1fr; gap: 17px; }
+  .passos li { grid-template-columns: 40px 1fr; gap: 11px; padding-top: 15px; }
+  .passos p { max-width: 410px; }
+
+  .cta { min-height: 0; display: grid; gap: 22px; margin-bottom: 62px; padding: 33px 24px; }
+  .cta h2 { font-size: 38px; }
+  .cta p { font-size: 12px; }
+  .rodape { grid-template-columns: 1fr 1fr; gap: 24px 14px; }
+  .rodape-marca { grid-column: 1 / -1; }
+  .rodape-fim { align-items: flex-start; margin-top: 9px; font-size: 8px; }
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media (max-width:860px){
-  .passos,.faq,footer{grid-template-columns:1fr;gap:24px}
+
+@media (max-width: 420px) {
+  .container { width: calc(100% - 32px); }
+  .faixa-conteudo > span { max-width: 39%; }
+  .faixa-contato { gap: 8px; font-size: 8px; }
+  .hero-acoes { flex-direction: column; }
+  .hero-foto { min-height: 305px; }
+  .equipe-grid { grid-template-columns: 1fr; }
+  .prof-foto { height: min(108vw, 390px); }
+  .rodape-fim { flex-direction: column; }
 }

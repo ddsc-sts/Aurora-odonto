@@ -1,32 +1,51 @@
-// Troque pelo número da clínica: 55 + DDD + número
-const TELEFONE = '5500000000000';
+// Número ilustrativo: +55, DDD 99 e telefone 99999-9999.
+const TELEFONE = '5599999999999';
 
-const abrirWhats = (msg) =>
-  window.open(`https://wa.me/${TELEFONE}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
-
-document.querySelectorAll('[data-whats]').forEach((el) => {
-  el.href = `https://wa.me/${TELEFONE}?text=${encodeURIComponent(el.dataset.whats)}`;
-  el.target = '_blank';
-  el.rel = 'noopener';
+document.querySelectorAll('[data-whats]').forEach((link) => {
+  link.href = `https://wa.me/${TELEFONE}?text=${encodeURIComponent(link.dataset.whats)}`;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
 });
 
 const menu = document.querySelector('#menu');
 const menuBtn = document.querySelector('.menu-btn');
-const alternarMenu = (abrir) => {
-  menu.classList.toggle('aberto', abrir);
-  menuBtn.setAttribute('aria-expanded', abrir);
-};
-menuBtn.addEventListener('click', () => alternarMenu(!menu.classList.contains('aberto')));
-menu.addEventListener('click', () => alternarMenu(false));
 
-const trilho = document.querySelector('.trilho');
-document.querySelectorAll('.seta').forEach((seta) =>
-  seta.addEventListener('click', () =>
-    trilho.scrollBy({ left: seta.dataset.dir * 276, behavior: 'smooth' })));
+function alternarMenu(aberto) {
+  menu.classList.toggle('aberto', aberto);
+  menuBtn.setAttribute('aria-expanded', String(aberto));
+  menuBtn.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+}
 
-document.querySelector('#form').addEventListener('submit', (e) => {
-  e.preventDefault();
-  const { nome, servico, data } = Object.fromEntries(new FormData(e.target));
-  const dia = data.split('-').reverse().join('/');
-  abrirWhats(`Olá! Sou ${nome} e quero agendar: ${servico}, no dia ${dia}.`);
+menuBtn.addEventListener('click', () => {
+  alternarMenu(menuBtn.getAttribute('aria-expanded') !== 'true');
 });
+
+menu.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => alternarMenu(false));
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') {
+    alternarMenu(false);
+    menuBtn.focus();
+  }
+});
+
+const movimentoReduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const elementosRevelados = [...document.querySelectorAll('[data-reveal]')];
+
+if (!movimentoReduzido && 'IntersectionObserver' in window) {
+  document.documentElement.classList.add('reveal-ready');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.14, rootMargin: '0px 0px -28px 0px' });
+
+  elementosRevelados.forEach((element, index) => {
+    element.style.setProperty('--reveal-delay', `${Math.min(index % 4, 3) * 75}ms`);
+    observer.observe(element);
+  });
+}
