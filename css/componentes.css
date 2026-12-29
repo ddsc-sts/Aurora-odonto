@@ -1,0 +1,17 @@
+.logo{display:flex;align-items:center;gap:8px}
+.logo svg{width:28px;fill:var(--agua)}
+.garantias{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;margin-top:24px;font-size:.9rem;font-weight:700}
+.garantias li::before{content:"✓ ";color:var(--agua)}
+article svg{width:52px;height:52px;padding:13px;margin-bottom:48px;border-radius:50%;background:var(--menta);fill:none;stroke:var(--agua);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:40px;list-style:none;counter-reset:passo}
+.passos li{counter-increment:passo;border-top:2px solid var(--menta);padding-top:24px}
+.passos li::before{content:counter(passo);display:grid;place-items:center;width:40px;height:40px;margin-bottom:16px;border-radius:50%;background:var(--agua);color:var(--branco);font-weight:800}
+
+.faq{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:start}
+details{border-bottom:1px solid var(--menta);padding:20px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin-top:12px}
+
+footer{max-width:1140px;margin:80px auto 0;padding:48px 24px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;border-top:1px solid var(--menta)}
+footer small{grid-column:1/-1;opacity:.75}

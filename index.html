@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurora Odonto | Seu sorriso bem cuidado</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/responsivo.css">
+</head>
+<body>
+  <header class="topo">
+    <a href="#inicio" class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3c2 0 3 1 5 1s3-1 5-1c3 0 4 3 3 6-1 2-1 3-1.500 6-.5 4-1 6-2.500 6s-1-6-3-6-1.500 6-3 6-2-2-2.500-6C5 12 5 11 4 9 3 6 4 3 7 3z"/></svg>Aurora Odonto</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#inicio">Início</a><a href="#sobre">A clínica</a><a href="#servicos">Tratamentos</a><a href="#agendar">Contato</a>
+    </nav>
+    <a class="botao" data-whats="Olá! Gostaria de falar com a clínica.">Falar no WhatsApp</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <h1>Seu sorriso em boas mãos, do primeiro dia em diante</h1>
+        <p>Odontologia para toda a família, com explicação clara, horário marcado e sem pressa.</p>
+        <a class="botao" data-whats="Olá! Quero agendar uma avaliação.">Agendar avaliação</a>
+        <a class="botao claro" href="#servicos">Ver tratamentos</a>
+        <ul class="garantias"><li>Orçamento explicado antes</li><li>Hora marcada</li><li>Todas as idades</li></ul>
+      </div>
+      <div class="hero-foto">
+        <img src="assets/img/dentista.jpg" onerror="this.onerror=null;this.src='assets/img/dentista.svg'" alt="Atendimento na Aurora Odonto">
+        <span class="flutuante um"><b>Seg a sáb</b>com hora marcada</span>
+        <span class="flutuante dois"><b>1ª consulta</b>avaliação completa</span>
+      </div>
+      <ul class="destaques">
+        <li><b>Prevenção</b>Limpeza e check-up</li>
+        <li><b>Implantes</b>Volte a mastigar bem</li>
+        <li><b>Clareamento</b>Com acompanhamento</li>
+      </ul>
+    </section>
+
+    <section class="bloco sobre" id="sobre">
+      <h2>Cuidar da boca é cuidar da saúde toda</h2>
+      <div>
+        <p>A odontologia vai além da estética: ajuda a mastigar, falar e viver sem dor. Consultas regulares encontram problemas cedo, quando o tratamento costuma ser mais simples.</p>
+        <p>Na Aurora, você entende cada etapa e o valor antes de começar.</p>
+      </div>
+    </section>
+
+    <section class="bloco" id="servicos">
+      <div class="cabeca">
+        <h2>Tratamentos em um só lugar</h2>
+        <div>
+          <button class="seta" data-dir="-1" aria-label="Anterior">‹</button>
+          <button class="seta" data-dir="1" aria-label="Próximo">›</button>
+        </div>
+      </div>
+      <div class="trilho">
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg><h3>Clínico geral</h3><p>Check-up, restaurações e limpeza.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9c5 8 13 8 18 0M7 13v3M12 15v3M17 13v3"/></svg><h3>Ortodontia</h3><p>Aparelhos fixos e alinhadores.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8M9 8h6M10 12h4M11 16h2M12 4v17"/></svg><h3>Implantes</h3><p>Reposição de dentes perdidos.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><h3>Clareamento</h3><p>Dentes mais claros, com segurança.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C-3 11 6-1 12 7c6-8 15 4 0 14z"/></svg><h3>Odontopediatria</h3><p>Atendimento paciente para crianças.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v6l-4 11-3-9-3 9-4-11z"/></svg><h3>Canal</h3><p>Trata a infecção e preserva o dente.</p></article>
+      </div>
+    </section>
+
+    <section class="bloco" id="consulta">
+      <h2>Como é a sua primeira consulta</h2>
+      <ol class="passos">
+        <li><h3>Conversa</h3><p>Você conta o que sente, seu histórico e o que espera do tratamento.</p></li>
+        <li><h3>Avaliação</h3><p>O dentista examina a boca e indica exames, se forem necessários.</p></li>
+        <li><h3>Plano</h3><p>Você recebe as opções, os prazos e os valores para decidir com calma.</p></li>
+      </ol>
+    </section>
+
+    <section class="bloco faq">
+      <h2>Dúvidas frequentes</h2>
+      <div>
+        <details><summary>De quanto em quanto tempo devo ir ao dentista?</summary><p>Muitas pessoas vão a cada seis meses, mas o intervalo ideal é definido pelo dentista.</p></details>
+        <details><summary>Clareamento é para qualquer pessoa?</summary><p>Não. É preciso avaliar dentes e gengiva antes de começar.</p></details>
+        <details><summary>A partir de que idade levar a criança?</summary><p>A recomendação comum é quando nasce o primeiro dente, até 1 ano de idade.</p></details>
+      </div>
+    </section>
+
+    <section class="bloco agendar" id="agendar">
+      <h2>Marque sua consulta</h2>
+      <form id="form">
+        <label>Nome<input name="nome" required></label>
+        <label>Tratamento
+          <select name="servico"><option>Avaliação</option><option>Limpeza</option><option>Ortodontia</option><option>Implante</option><option>Clareamento</option></select>
+        </label>
+        <label>Data preferida<input type="date" name="data" required></label>
+        <button class="botao">Enviar pelo WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div><b>Aurora Odonto</b><p>Odontologia clara e acolhedora para toda a família.</p></div>
+    <div><b>Atendimento</b><p>Segunda a sexta, 8h às 19h<br>Sábado, 8h às 12h</p></div>
+    <div><b>Endereço</b><p>Rua das Flores, 100</p></div>
+    <small>Clínica e dados fictícios, criados para portfólio.</small>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
